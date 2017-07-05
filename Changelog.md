@@ -1,0 +1,12 @@
+# Changelog of tcmj-pug-enums
+
+
+## Version 1.2.7.1
+* Feature: Override Subfield Names #3
+* Cosmetic: Change system parameter names #4
+* Maven plugin does not work without subfields #5
+* Ability to define javadoc on class level in maven-plugin #6
+
+
+## Version 1.2.6.15
+* First Release Version with a working version of all modules.
