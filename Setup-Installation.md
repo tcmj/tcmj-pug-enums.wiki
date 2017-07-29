@@ -53,7 +53,7 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>tcmj-pug-enums</artifactId>
-  <version>1.2.7.1</version>
+  <version>1.2.7.15</version>
   <type>pom</type>
 </dependency>
 
@@ -61,7 +61,7 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-api</artifactId>
-  <version>1.2.7.1</version>
+  <version>1.2.7.15</version>
   <type>pom</type>
 </dependency>
 
@@ -69,7 +69,7 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-datasources</artifactId>
-  <version>1.2.7.1</version>
+  <version>1.2.7.15</version>
   <type>pom</type>
 </dependency>
 
@@ -77,7 +77,7 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-builder</artifactId>
-  <version>1.2.7.1</version>
+  <version>1.2.7.15</version>
   <type>pom</type>
 </dependency>
 
@@ -85,7 +85,7 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-exporter</artifactId>
-  <version>1.2.7.1</version>
+  <version>1.2.7.15</version>
   <type>pom</type>
 </dependency>
 
@@ -93,7 +93,7 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
 <dependency>
   <groupId>com.tcmj.plugins</groupId>
   <artifactId>pug-enum-maven-plugin</artifactId>
-  <version>1.2.7.1</version>
+  <version>1.2.7.15</version>
   <type>pom</type>
 </dependency>
 
@@ -114,13 +114,13 @@ repositories {
 
 ### Gradle Dependencies
 ```java
-compile 'com.tcmj.pug:tcmj-pug-enums:1.2.7.1'
-compile 'com.tcmj.pug:pug-enum-api:1.2.7.1'
-compile 'com.tcmj.pug:pug-enum-datasources:1.2.7.1'
-compile 'com.tcmj.pug:pug-enum-builder:1.2.7.1'
-compile 'com.tcmj.pug:pug-enum-exporter:1.2.7.1'
+compile 'com.tcmj.pug:tcmj-pug-enums:1.2.7.15'
+compile 'com.tcmj.pug:pug-enum-api:1.2.7.15'
+compile 'com.tcmj.pug:pug-enum-datasources:1.2.7.15'
+compile 'com.tcmj.pug:pug-enum-builder:1.2.7.15'
+compile 'com.tcmj.pug:pug-enum-exporter:1.2.7.15'
 
-compile 'com.tcmj.plugins:pug-enum-maven-plugin:1.2.7.1'
+compile 'com.tcmj.plugins:pug-enum-maven-plugin:1.2.7.15'
 ```
 
 
