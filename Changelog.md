@@ -1,5 +1,9 @@
 # Changelog of tcmj-pug-enums
 
+## Version 1.2.9.15 <development version - not released>
+* Support for NamingStrategies in the maven plugin for constants and fields
+
+
 ## Version 1.2.7.15
 * Bugfix: URLHtmlDataProvider Subcolumns must be ordered #15
 * Refactor: ExportOptions architecture changed #8
