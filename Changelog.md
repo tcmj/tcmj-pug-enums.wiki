@@ -1,6 +1,10 @@
 # Changelog of tcmj-pug-enums
 
-## Version 1.2.9.15 <development version - not released>
+## Version 1.3.1 <development version - not yet released>
+* TBD
+
+
+## Version 1.2.9.15
 * Support for NamingStrategies in the maven plugin for constants and fields
 
 
