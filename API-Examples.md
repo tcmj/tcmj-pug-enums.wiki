@@ -35,7 +35,7 @@ Fluent example using a anonymous static data provider
 We now have three fields where we want to save the real color data as an integer 
 We define datatypes (int.class) and names of course (r-g-b)
 We also use the same ClassBuilder implementation like in Example01 but this time we call a factory method
-Export on the console through the ReportingEnumExporter
+and export on the console through the ReportingEnumExporter
 
     Fluent.builder()
       .dataProvider(() -> {
