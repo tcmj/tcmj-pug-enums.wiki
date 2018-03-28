@@ -1,4 +1,4 @@
-# [MavenPlugin] Usage Example 01
+# [MavenPlugin] Usage Example 02
 
 ## Description
 * We want to extract country codes from wikipedia [URL](https://en.wikipedia.org/wiki/ISO_3166-1)
