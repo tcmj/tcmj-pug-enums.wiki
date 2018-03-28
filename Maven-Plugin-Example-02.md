@@ -69,4 +69,8 @@
     }
 
 
+## Testcases can be found at:
+* https://github.com/tcmj/tcmj-pug-enums/blob/master/maven-plugin/src/test/java/com/tcmj/pug/enums/mvn/GenerateEnumHtmlMojoTest.java
+
+* https://github.com/tcmj/tcmj-pug-enums/blob/master/maven-plugin/src/test/resources/projects/html2/pom.xml
  
