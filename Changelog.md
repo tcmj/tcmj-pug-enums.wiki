@@ -1,7 +1,15 @@
 # Changelog of tcmj-pug-enums
 
-## Version 1.3.1 <development version - not yet released>
-* TBD
+## Version 1.3.2 <development version - not yet released>
+tbd
+
+## Version 1.3.1 
+* Removed withClassname from Fluent API - it should be set on the ClassBuilder instead
+* It is also possible to set the classname via the dataprovider as an alternative way
+* New property in the maven plugin 'keepFirstRow' to not skip record number one (see Example 7)
+* New property 'valuesToSkip' implemented which can be filled via constant names or row numbers .this closes #22
+* Implemented to create static get method via the API
+* Many improvements, fixes ...
 
 
 ## Version 1.2.9.15
