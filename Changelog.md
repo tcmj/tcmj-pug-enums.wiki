@@ -1,8 +1,11 @@
 # Changelog of tcmj-pug-enums
-## Version 1.3.3 <development version - not yet released>
 
+## Version 1.3.4 <development version - not yet released>
 
-## Version 1.3.2
+## Version 1.3.3 
+* added some missing files which made previous version not useable
+
+## Version 1.3.2 <does not work due to missing files>
 * Issue #10 Fix File Encoding Issues when writing java files
 * Route all slf4j loggings to the maven logger
 * New NamingStrategies: removeCommas, aToZandNumbersOnly
