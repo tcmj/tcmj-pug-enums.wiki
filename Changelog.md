@@ -1,7 +1,14 @@
 # Changelog of tcmj-pug-enums
+## Version 1.3.3 <development version - not yet released>
 
-## Version 1.3.2 <development version - not yet released>
-tbd
+
+## Version 1.3.2
+* Issue #10 Fix File Encoding Issues when writing java files
+* Route all slf4j loggings to the maven logger
+* New NamingStrategies: removeCommas, aToZandNumbersOnly
+* Fixed a file not found issue when starting from a maven parent project
+* Improved loading of source url when using maven-plugin
+
 
 ## Version 1.3.1 
 * Removed withClassname from Fluent API - it should be set on the ClassBuilder instead
