@@ -1,0 +1,119 @@
+<h1>Example data which can be used to test tcmj pug enums </h1>
+<h2>Planets of the universe</h2>
+<p>1 AE = 149.597.870.700 Meter</p>
+<table id="tblPlanets" style="width:100%;">
+    <tr>
+        <th>Rang</th>
+        <th>Name</th>
+        <th>Perihelion AE</th>
+        <th>Aphelion AE</th>
+        <th>Diameter km</th>
+        <th id="Sonnenumlaufzeit">Orbital period days</th>
+        <th>Orbital avg speed km/s</th>
+        <th>Rotation period</th>
+        <th>Equatorial rotation velocity km/h</th>
+    </tr>
+    <tr>
+        <td class="ran">1</td>
+        <td class="nam" id="Mercury"><em>Mercury</em></td>
+        <td class="dst" align="right" align="right">0,30</td>
+        <td class="dst" align="right">0,46</td>
+        <td class="dia">4.880</td>
+        <td class="dst" align="right">88</td>
+        <td class="dst" align="right">47</td>
+        <td class="dst" align="right">59d</td>
+        <td class="dst" align="right">10892 km/h (3026 m/s)</td>
+    </tr>
+    <tr>
+        <td class="ran">2</td>
+        <td class="nam"><em>Venus</em></td>
+        <td class="dst" align="right">0,71</td>
+        <td class="dst" align="right">0,72</td>
+        <td class="dia">12.103</td>
+        <td class="dst" align="right">225</td>
+        <td class="dst" align="right">35</td>
+        <td class="dst" align="right">243d</td>
+        <td class="dst" align="right">6,52 km/h (1,81 m/s)</td>
+    </tr>
+    <tr>
+        <td class="ran">3</td>
+        <td class="nam"><em>Earth</em></td>
+        <td class="dst" align="right">0,98</td>
+        <td class="dst" align="right">1,02</td>
+        <td class="dia">12.756</td>
+        <td class="dst" align="right">365</td>
+        <td class="dst" align="right">30</td>
+        <td class="dst" align="right">1d</td>
+        <td class="dst" align="right">1674 km/h (465,1 m/s)</td>
+    </tr>
+    <tr>
+        <td class="ran">4</td>
+        <td class="nam"><em>Mars</em></td>
+        <td class="dst" align="right">1,38</td>
+        <td class="dst" align="right">1,67</td>
+        <td class="dia">6.792</td>
+        <td class="dst" align="right">687</td>
+        <td class="dst" align="right">24</td>
+        <td class="dst" align="right">1d</td>
+        <td class="dst" align="right">868 km/h (241,17 m/s)</td>
+    </tr>
+    <tr>
+        <td class="ran">5</td>
+        <td class="nam"><em>Jupiter</em></td>
+        <td class="dst" align="right">4,95</td>
+        <td class="dst" align="right">5,46</td>
+        <td class="dia">142.984</td>
+        <td class="dst" align="right">4333</td>
+        <td class="dst" align="right">13</td>
+        <td class="dst" align="right">10h</td>
+        <td class="dst" align="right">45000 km/h (12.6 km/s)</td>
+    </tr>
+    <tr>
+        <td class="ran">6</td>
+        <td class="nam"><em>Saturn</em></td>
+        <td class="dst" align="right">9,04</td>
+        <td class="dst" align="right">10,12</td>
+        <td class="dia">120.536</td>
+        <td class="dst" align="right">10759</td>
+        <td class="dst" align="right">10</td>
+        <td class="dst" align="right">10h</td>
+        <td class="dst" align="right">35500 km/h (9.87 km/s)</td>
+    </tr>
+    <tr>
+        <td class="ran">7</td>
+        <td class="nam"><em>Uranus</em></td>
+        <td class="dst" align="right">18,32</td>
+        <td class="dst" align="right">20,08</td>
+        <td class="dia">51.118</td>
+        <td class="dst" align="right">30689</td>
+        <td class="dst" align="right">7</td>
+        <td class="dst" align="right">17h</td>
+        <td class="dst" align="right">9320 km/h (2.59 km/s)</td>
+    </tr>
+    <tr>
+        <td class="ran">8</td>
+        <td class="nam"><em>Neptune</em></td>
+        <td class="dst" align="right">29,81</td>
+        <td class="dst" align="right">30,33</td>
+        <td class="dia">49.528</td>
+        <td class="dst" align="right">60182</td>
+        <td class="dst" align="right">5</td>
+        <td class="dst" align="right">16h</td>
+        <td class="dst" align="right">9650 km/h (2.68 km/s)</td>
+    </tr>
+    <tr>
+        <td class="ran">9</td>
+        <td class="nam"><em>Pluto</em></td>
+        <td class="dst" align="right">29,66</td>
+        <td class="dst" align="right">49,31</td>
+        <td class="dia">2.374</td>
+        <td class="dst" align="right">90560</td>
+        <td class="dst" align="right">5</td>
+        <td class="dst" align="right">6d 9h</td>
+        <td class="dst" align="right">47.18 km/h</td>
+    </tr>
+</table>
+
+<p>
+Feel free to use this page to test pug enums!
+</p>
