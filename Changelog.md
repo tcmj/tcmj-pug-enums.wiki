@@ -1,6 +1,11 @@
 # Changelog of tcmj-pug-enums
 
-## Version 1.3.4 <development version - not yet released>
+
+## Version 1.3.4 
+* change default lifecycle phase to GENERATE_SOURCES
+* rename sourceDirectory to outputDirectory (deprecated the old one)
+* maven will be informed to use our outputDirectory during plugin execution
+* some minor changes in logging output
 
 ## Version 1.3.3 
 * added some missing files which made previous version not useable
