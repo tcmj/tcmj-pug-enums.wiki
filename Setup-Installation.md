@@ -9,7 +9,9 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
 
 ## Maven
 
-### Maven Repository
+### Maven Repository (settings.xml)
+* You can define the repository globally in your settings.xml
+
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <settings xsi:schemaLocation='http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd'
@@ -44,65 +46,77 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
     </activeProfiles>
 </settings>
 ```
+### Maven Dependencies to use the maven plugin
+```
+...
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>com.tcmj.plugins</groupId>
+                <artifactId>pug-enum-maven-plugin</artifactId>
+                <version>1.3.4</version>
+                <executions>
+                    <execution>
+                        <id>my-country-enum</id>
+                        <phase>generate-sources</phase>
+                        <goals>
+                            <goal>generate-enum</goal>
+                        </goals>
+                    </execution>
+                </executions>
+                <configuration>
+                    <className>com.tcmj.Planets</className>
+                     ...
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+```
+...
 
 
-
-### Maven Dependencies
+### Maven Dependencies for usage in java code
 ```xml
-<!-- Parent pom not needed directly (only transitive) -->
-<dependency>
-  <groupId>com.tcmj.pug</groupId>
-  <artifactId>tcmj-pug-enums</artifactId>
-  <version>1.3.1</version>
-  <type>pom</type>
-</dependency>
 
 <!-- The API is used in each sub module -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-api</artifactId>
-  <version>1.3.1</version>
+  <version>1.3.4</version>
 </dependency>
 
 <!-- Implementations of datasources (Html,Json) -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-datasources</artifactId>
-  <version>1.3.1</version>
+  <version>1.3.4</version>
 </dependency>
 
 <!-- Implementations of Java enum class builders  -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-builder</artifactId>
-  <version>1.3.1</version>
+  <version>1.3.4</version>
 </dependency>
 
 <!-- Implementations of exporters (FileSystem, ClassLoader)  -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-exporter</artifactId>
-  <version>1.3.1</version>
-</dependency>
-
-<!-- xXx maven-plugin xXx -->
-<dependency>
-  <groupId>com.tcmj.plugins</groupId>
-  <artifactId>pug-enum-maven-plugin</artifactId>
-  <version>1.3.1</version>
+  <version>1.3.4</version>
 </dependency>
 
 <!-- Usage Examples  -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-examples-api</artifactId>
-  <version>1.3.1</version>
+  <version>1.3.4</version>
 </dependency>
-
 
 ```
 
 ***
+
 
 ## Gradle
 
@@ -117,14 +131,14 @@ repositories {
 
 ### Gradle Dependencies
 ```java
-compile 'com.tcmj.pug:tcmj-pug-enums:1.3.1'
-compile 'com.tcmj.pug:pug-enum-api:1.3.1'
-compile 'com.tcmj.pug:pug-enum-datasources:1.3.1'
-compile 'com.tcmj.pug:pug-enum-builder:1.3.1'
-compile 'com.tcmj.pug:pug-enum-exporter:1.3.1'
-compile 'com.tcmj.pug:pug-enum-examples-api:1.3.1'
+compile 'com.tcmj.pug:tcmj-pug-enums:1.3.4'
+compile 'com.tcmj.pug:pug-enum-api:1.3.4'
+compile 'com.tcmj.pug:pug-enum-datasources:1.3.4'
+compile 'com.tcmj.pug:pug-enum-builder:1.3.4'
+compile 'com.tcmj.pug:pug-enum-exporter:1.3.4'
+compile 'com.tcmj.pug:pug-enum-examples-api:1.3.4'
 
-compile 'com.tcmj.plugins:pug-enum-maven-plugin:1.3.1'
+compile 'com.tcmj.plugins:pug-enum-maven-plugin:1.3.4'
 ```
 
 
