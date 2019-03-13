@@ -1,5 +1,8 @@
 # Changelog of tcmj-pug-enums
 
+## Version 1.3.5 (current development version)
+* MetaDataExtractor overworked (regexified)
+
 
 ## Version 1.3.4 
 * change default lifecycle phase to GENERATE_SOURCES
