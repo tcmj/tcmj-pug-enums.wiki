@@ -54,7 +54,7 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
             <plugin>
                 <groupId>com.tcmj.plugins</groupId>
                 <artifactId>pug-enum-maven-plugin</artifactId>
-                <version>1.3.4</version>
+                <version>1.3.5</version>
                 <executions>
                     <execution>
                         <id>my-country-enum</id>
@@ -82,35 +82,35 @@ https://dl.bintray.com/tcmj/tcmj-pug-enums/com/tcmj/pug/tcmj-pug-enums/
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-api</artifactId>
-  <version>1.3.4</version>
+  <version>1.3.5</version>
 </dependency>
 
 <!-- Implementations of datasources (Html,Json) -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-datasources</artifactId>
-  <version>1.3.4</version>
+  <version>1.3.5</version>
 </dependency>
 
 <!-- Implementations of Java enum class builders  -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-builder</artifactId>
-  <version>1.3.4</version>
+  <version>1.3.5</version>
 </dependency>
 
 <!-- Implementations of exporters (FileSystem, ClassLoader)  -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-exporter</artifactId>
-  <version>1.3.4</version>
+  <version>1.3.5</version>
 </dependency>
 
 <!-- Usage Examples  -->
 <dependency>
   <groupId>com.tcmj.pug</groupId>
   <artifactId>pug-enum-examples-api</artifactId>
-  <version>1.3.4</version>
+  <version>1.3.5</version>
 </dependency>
 
 ```
@@ -131,14 +131,14 @@ repositories {
 
 ### Gradle Dependencies
 ```java
-compile 'com.tcmj.pug:tcmj-pug-enums:1.3.4'
-compile 'com.tcmj.pug:pug-enum-api:1.3.4'
-compile 'com.tcmj.pug:pug-enum-datasources:1.3.4'
-compile 'com.tcmj.pug:pug-enum-builder:1.3.4'
-compile 'com.tcmj.pug:pug-enum-exporter:1.3.4'
-compile 'com.tcmj.pug:pug-enum-examples-api:1.3.4'
+compile 'com.tcmj.pug:tcmj-pug-enums:1.3.5'
+compile 'com.tcmj.pug:pug-enum-api:1.3.5'
+compile 'com.tcmj.pug:pug-enum-datasources:1.3.5'
+compile 'com.tcmj.pug:pug-enum-builder:1.3.5'
+compile 'com.tcmj.pug:pug-enum-exporter:1.3.5'
+compile 'com.tcmj.pug:pug-enum-examples-api:1.3.5'
 
-compile 'com.tcmj.plugins:pug-enum-maven-plugin:1.3.4'
+compile 'com.tcmj.plugins:pug-enum-maven-plugin:1.3.5'
 ```
 
 
