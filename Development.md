@@ -17,6 +17,7 @@
 - project name is `sprint_1_2_3`
 
 # Release
+- Merge feature branches into master and switch to master branch
 - Manually update pom.xml in the root folder and cut of `-SNAPSHOT` version.
 - Update child poms via `mvn -DgenerateBackupPoms=false versions:update-child-modules`
 - Edit root readme.md file and update versions (commit/push)
